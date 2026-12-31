@@ -1,1 +1,1 @@
-{"name":"chidex-pair","version":"1.0.0","main":"index.js","scripts":{"start":"node index.js"},"dependencies":{"express":"^4.19.2","pino":"^9.0.0","@whiskeysockets/baileys":"^6.7.18"}}
+{"name":"chidex-pair","version":"1.0.0","main":"index.js","scripts":{"start":"node index.js"},"dependencies":{"express":"^4.19.2","pino":"^9.0.0","@whiskeysockets/baileys":"latest"}}
